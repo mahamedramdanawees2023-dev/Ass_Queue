@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ass_Queue/Ass_Queue.vcxproj" Id="0d165768-6d5d-4c29-b4da-9a87f4cf069e" />
+</Solution>
